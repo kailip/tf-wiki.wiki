@@ -1,1 +1,4 @@
-Welcome to the tf-wiki wiki!
+# Spis treści:
+1. [[ Walka ]]
+2. [[ Zioła ]]
+3. ...
