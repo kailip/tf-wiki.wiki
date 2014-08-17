@@ -9,3 +9,5 @@
     * `/opcje` - wyświetlenie wszystkich opcji
     * `/opcje rozkazy` - wyświetlenie usawienia rozkazów
     * `/opcje cel +` - włączenie wskazywania przeciwnika jako cel ataku
+
+# Klawisze funkcyjne
