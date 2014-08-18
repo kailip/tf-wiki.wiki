@@ -11,4 +11,25 @@
     * `/opcje cel +` - włączenie wskazywania przeciwnika jako cel ataku
 
 # Klawisze funkcyjne
-Gdy prowadzący drużyne wskaże cel ataku, atak na niego zostaje podbindowany pod przycisk **F2**. Gdy cel ataku zostanie zasłonięty, przełamanie zostaje podbindowane pod przycisk **F1**. Dodatkowo, gdy ktoś nie będący celem ataku zostanie zasłonięty przed ciosami twoimi bądź członka twojej drużyny, atak na niego zostaje podbindowany pod przycisk **F4**, a przełamanie pod przycisk **F3**.
+## Podstawowe
+Gdy prowadzący drużyne wskaże cel ataku, atak na niego zostaje podbindowany pod przycisk **F2**. Gdy cel ataku zostanie zasłonięty, przełamanie zostaje podbindowane pod przycisk **F1**.  
+Dodatkowo, gdy ktoś nie będący celem ataku zostanie zasłonięty przed ciosami twoimi bądź członka twojej drużyny, atak na niego zostaje podbindowany pod przycisk **F4**, a przełamanie pod przycisk **F3**.  
+Gdy prowadzący drużyne wskaże cel obrony, zasłona zostaje podbindowana pod przycisk **F5**. Gdy ty jesteś prowadzącym, a członek twojej drużyny zostaje przełamany, rozkaz zasłony oraz wskazanie jako cel obrony zostaje podbindowane pod przycisk **F6**.
+## Drużynowe
+Sprawdzając kondycję, przy imieniu członków drużyny widzimy numerację (np. D1, D2, ...), a także oznaczenie lidera (np. L3). Numer ten wykorzystujemy korzystając z klawiszy funkcyjnych w połączeniu z przyciskami ALT i/lub SHIFT. Domyślne ustawienia są następujące:
+* **SHIFT + Fx** - zasłona x-tego członka drużyny
+* **ALT + Fx** - rozkaz zasłony x-tego członka drużyny
+    * **ALT + F10** - rozkaz zasłony siebie
+* **ALT + SHIFT + Fx** - grupowa zasłona x-tego członka drużyny
+
+## Personalizacja
+Działanie klawiszy funkcyjnych w połączeniu z przyciskami ALT i/lub SHIFT możemy spersonalizować w pliku naszej postacji (np. dhogrin.tf). Domyślne ustawienia wyglądają następująco:  
+`/set _shift_action=_zaslon`  
+`/set _alt_shift_action=_wycofaj`  
+`/set _alt_action=_order_zaslon`
+
+Możliwe do wyboru opcje to:
+* `_zaslon` - zasłona
+* `_zaslon_przed_grupa` - zasłona grupowa
+* `_order_zaslon` - rozkaz zasłony
+* `_wycofka` - wycofanie się
