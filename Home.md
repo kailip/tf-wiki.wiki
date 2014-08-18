@@ -1,4 +1,5 @@
 # Spis treści:
+1. [[ Przygotowania ]]
 1. [[ Walka ]]
-2. [[ Zioła ]]
-3. ...
+1. [[ Zioła ]]
+1. ...
