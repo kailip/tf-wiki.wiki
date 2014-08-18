@@ -11,3 +11,4 @@
     * `/opcje cel +` - włączenie wskazywania przeciwnika jako cel ataku
 
 # Klawisze funkcyjne
+Gdy prowadzący drużyne wskaże cel ataku, atak na niego zostaje podbindowany pod przycisk **F2**. Gdy cel ataku zostanie zasłonięty, przełamanie zostaje podbindowane pod przycisk **F1**. Dodatkowo, gdy ktoś nie będący celem ataku zostanie zasłonięty przed ciosami twoimi bądź członka twojej drużyny, atak na niego zostaje podbindowany pod przycisk **F4**, a przełamanie pod przycisk **F3**.
