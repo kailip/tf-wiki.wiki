@@ -4,7 +4,7 @@ Do pełnego działania skryptów, wymagany jest klient TinyFugue z wbudowaną ob
 ## Instalcja mappera
 
 # PuTTY
-Aby klawisze funkcyjne, a także ich kombinacje z przyciskami ALT i/lub SHIFT działały jak należy, w ustawieniach PuTTY należy zmienić domyślne opcje: **Terminal -> Keyboard ustawić Xterm R6**
+Aby klawisze funkcyjne, a także ich kombinacje z przyciskami ALT i/lub SHIFT działały jak należy, w ustawieniach PuTTY należy zmienić domyślne opcje: **Terminal -> Keyboard** ustawić **Xterm R6**
 
 # Arkadia
 Aby w pełni cieszyć się z dobrodziejstw skryptów, należy ustawić na Arkadii następujące opcje:  
