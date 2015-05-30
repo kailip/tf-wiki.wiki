@@ -1,3 +1,6 @@
+#TF
+Do pełnego działania skryptów, wymagany jest klient TinyFugue z wbudowaną obsługą Pythona oraz GMCP.
+
 # PuTTY
 Aby klawisze funkcyjne, a także ich kombinacje z przyciskami ALT i/lub SHIFT działały jak należy, w ustawieniach PuTTY należy zmienić domyślne opcje: **Terminal -> Keyboard ustawić Xterm R6**
 
