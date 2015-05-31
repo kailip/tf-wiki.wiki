@@ -1,6 +1,17 @@
 #TF
 Do pełnego działania skryptów, wymagany jest klient TinyFugue z wbudowaną obsługą Pythona oraz GMCP. Można go ściągnąć [tutaj](https://github.com/mahakam/tf).
 ## Instalacja TF'a
+Instalacja wymaganych pakietów:
+
+    apt-get install build-essential gcc libc-dev libpcre3-dev python-dev
+
+Instalcja klienta:
+    
+    git clone git@github.com:mahakam/tf.git  
+    cd tf
+    ./configure --enable-gmcp --enable-python
+    make
+    make install
 ## Instalacja mappera
 ## Instalacja skryptów
 
