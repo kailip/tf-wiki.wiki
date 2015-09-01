@@ -3,7 +3,7 @@ Do pełnego działania skryptów, wymagany jest klient TinyFugue z wbudowaną ob
 ## Instalacja TF'a
 Instalacja wymaganych pakietów:
 
-    apt-get install build-essential gcc libc-dev libpcre3-dev python-dev
+    apt-get install build-essential gcc libc-dev libpcre3-dev python-dev libncurses5 libncurses5-dev
 
 Instalcja klienta:
     
