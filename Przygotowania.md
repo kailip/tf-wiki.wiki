@@ -17,7 +17,9 @@ Instalcja klienta:
 ## Instalacja skryptów
 
 # PuTTY
-Aby klawisze funkcyjne, a także ich kombinacje z przyciskami ALT i/lub SHIFT działały jak należy, w ustawieniach PuTTY należy zmienić domyślne opcje: **Terminal -> Keyboard** ustawić **Xterm R6**
+Aby klawisze funkcyjne, a także ich kombinacje z przyciskami ALT i/lub SHIFT działały jak należy, w ustawieniach PuTTY:
+ * **Terminal -> Keyboard** wybieramy **Xterm R6**
+ * **Window -> Behaviour** odznaczamy opcję **Window closes on ALT-F4**
 
 # Arkadia
 Aby w pełni cieszyć się z dobrodziejstw skryptów, należy ustawić na Arkadii następujące opcje:  
