@@ -23,13 +23,12 @@ Sprawdzając kondycję, przy imieniu członków drużyny widzimy numerację (np.
 * **ALT + SHIFT + Fx** - grupowa zasłona x-tego członka drużyny
 
 ## Personalizacja
-Działanie klawiszy funkcyjnych w połączeniu z przyciskami ALT i/lub SHIFT możemy spersonalizować w pliku naszej postacji (np. dhogrin.tf). Domyślne ustawienia wyglądają następująco:  
+Działanie klawiszy funkcyjnych w połączeniu z przyciskami ALT i/lub SHIFT możemy spersonalizować w pliku naszej postacji (np. ~/tf-data/dhogrin/character_config.tf). Domyślne ustawienia wyglądają następująco:  
 `/set _shift_action=_zaslon`  
 `/set _alt_shift_action=_wycofaj`  
 `/set _alt_action=_order_zaslon`
 
 Możliwe do wyboru opcje to:
 * `_zaslon` - zasłona
-* `_zaslon_przed_grupa` - zasłona grupowa
 * `_order_zaslon` - rozkaz zasłony
 * `_wycofka` - wycofanie się
