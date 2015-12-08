@@ -1,3 +1,6 @@
 ## Komendy do wykonania w róznych miejscach:
-* `/sc` - zastukaj w sciane
+* `/krata` - podnieś kratę
+* `/sc` - zastukaj w scianę
+* `/szczel` - przeciśnij się przez szczelinę
+
 
