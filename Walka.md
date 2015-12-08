@@ -4,6 +4,7 @@
 * `/prz [kogo]` - wyjście zza zaslony, przełamanie obrony; jeżeli argument _kogo_ zostanie pominięty, przełamana zostanie obrona domyślnego cel ataku
 * `/cel [kogo]` - ustawienie domyślnego celu ataku; jeżeli argument _kogo_ zostanie pominięty, wyświetlony zostanie obecny domyślny cel ataku
 
+* `/db` - dobądź broni
 * `/pw` - zaprzestanie walki
 
 ## Personalizacja
@@ -34,3 +35,8 @@ Możliwe do wyboru opcje to:
 * `_zaslon` - zasłona
 * `_order_zaslon` - rozkaz zasłony
 * `_wycofka` - wycofanie się
+
+# Statystyki walki
+/zabici - Licznik ofiar  (sesja/razem)
+/dzisiaj - Ofiary dzisiaj (sesja/razem)
+
