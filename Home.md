@@ -5,3 +5,4 @@
 1. [[ Zwiedzenie ]] 
 1. [[ Postac ]]
 1. [[ Gildia ]]
+1. [[ Mapa ]]
