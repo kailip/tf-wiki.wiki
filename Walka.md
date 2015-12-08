@@ -5,7 +5,7 @@
 * `/cel [kogo]` - ustawienie domyślnego celu ataku; jeżeli argument _kogo_ zostanie pominięty, wyświetlony zostanie obecny domyślny cel ataku
 
 * `/db` - dobądź broni
-* `/pw` - zaprzestanie walki
+* `/pw` - przestań walczyć
 
 ## Personalizacja
 * `/opcje [opcja [+/-]]` - wyświetlenie bądź zmiana ustawień, które respektowane są przez komendy `/zabij` i `/bij` (ta jednak, niezależnie od wybranych opcji, zawsze pomija rozkaz ataku). Przykłady użycia:
