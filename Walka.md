@@ -4,6 +4,8 @@
 * `/prz [kogo]` - wyjście zza zaslony, przełamanie obrony; jeżeli argument _kogo_ zostanie pominięty, przełamana zostanie obrona domyślnego cel ataku
 * `/cel [kogo]` - ustawienie domyślnego celu ataku; jeżeli argument _kogo_ zostanie pominięty, wyświetlony zostanie obecny domyślny cel ataku
 
+* `/pw` - zaprzestanie walki
+
 ## Personalizacja
 * `/opcje [opcja [+/-]]` - wyświetlenie bądź zmiana ustawień, które respektowane są przez komendy `/zabij` i `/bij` (ta jednak, niezależnie od wybranych opcji, zawsze pomija rozkaz ataku). Przykłady użycia:
     * `/opcje` - wyświetlenie wszystkich opcji
