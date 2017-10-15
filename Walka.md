@@ -13,6 +13,11 @@
     * `/opcje rozkazy` - wyświetlenie usawienia rozkazów
     * `/opcje cel +` - włączenie wskazywania przeciwnika jako cel ataku
 
+# Antyspam
+Antyspam sprawia, że walka, szczególnie w dużej grupie, staje się dużo bardziej przejrzysta. Poziom antyspamu może być ustawiony na liczbę z zakresu <0, 10>. Przy antyspamie ustawionym na 0, widzimy wszystkie ataki, włącznie z unikami, wyparowaniami, zbiciami tarczą i ciosami nietrafionymi. Im wyższy poziom, tym więcej komunikatów dotyczących zadawanych obrażeń jest filtrowanych. Wartość 4-5 jest dobrą wartością na start.
+* `/antyspam` - pozwala sprawdzić obecnie ustawiony poziom antyspamu
+* `/antyspam <liczba>` - pozwala ustawić nową wartość antyspamu
+
 # Klawisze funkcyjne
 ## Podstawowe
 Gdy prowadzący drużyne wskaże cel ataku, atak na niego zostaje podbindowany pod przycisk **F2**. Gdy cel ataku zostanie zasłonięty, przełamanie zostaje podbindowane pod przycisk **F1**.  
