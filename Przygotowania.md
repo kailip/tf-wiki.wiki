@@ -8,7 +8,7 @@ Instalacja wymaganych pakietów:
 
 Instalcja klienta:
     
-    git clone git@github.com:mahakam/tf.git  
+    git clone https://github.com/mahakam/tf.git  
     cd tf
     ./configure --enable-gmcp --enable-python
     make
